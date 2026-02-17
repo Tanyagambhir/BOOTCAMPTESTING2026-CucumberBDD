@@ -1,0 +1,180 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "start_timestamp": "2026-02-13T07:06:16.030Z",
+        "line": 3,
+        "name": "EndToEnd Testing Swag Labs Functionalities",
+        "description": "",
+        "id": "checking-login-\u0026-logout-functionalities-of-swag-labs;endtoend-testing-swag-labs-functionalities",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 2521211200,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "User should open Chrome browser",
+            "match": {
+              "location": "StepDefination.TestCaseDesignSteps.user_should_open_chrome_browser()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 3059638800,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "User should Enter the URL in Browser",
+            "match": {
+              "location": "StepDefination.TestCaseDesignSteps.user_should_enter_the_url_in_browser()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 18021200,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "User should Navigate Home page",
+            "match": {
+              "location": "StepDefination.TestCaseDesignSteps.user_should_navigate_home_page()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 214277600,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "User should Enter the username and password in edit box.",
+            "match": {
+              "location": "StepDefination.TestCaseDesignSteps.user_should_enter_the_username_and_password_in_edit_box()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 176892200,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "Click on Login PushButton",
+            "match": {
+              "location": "StepDefination.TestCaseDesignSteps.click_on_login_push_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 10141800,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "Message displayed Swag Labs successfully",
+            "match": {
+              "location": "StepDefination.TestCaseDesignSteps.message_displayed_swag_labs_successfully()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 116389300,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "Place handover on Sauce Labs backpack item and click",
+            "match": {
+              "location": "StepDefination.TestCaseDesignSteps.place_handover_on_sauce_labs_backpack_item_and_click()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 77289700,
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "Click on add to cart PushButton",
+            "match": {
+              "location": "StepDefination.TestCaseDesignSteps.click_on_add_to_cart_push_button()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 143083800,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "Click on continue Shopping PushButton",
+            "match": {
+              "location": "StepDefination.TestCaseDesignSteps.click_on_continue_shopping_push_button()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 113838000,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "User should Place handover on Sauce Labs bike Light item",
+            "match": {
+              "location": "StepDefination.TestCaseDesignSteps.user_should_place_handover_on_sauce_labs_bike_light_item()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 141205900,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "Click on Add To Cart PushButton",
+            "match": {
+              "location": "StepDefination.TestCaseDesignSteps.click_on_add_to_cart_push_button2()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 81055500,
+              "status": "passed"
+            },
+            "line": 16,
+            "name": "Click on Checkout",
+            "match": {
+              "location": "StepDefination.TestCaseDesignSteps.click_on_checkout()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 370318400,
+              "status": "passed"
+            },
+            "line": 17,
+            "name": "User should Quit Swag Labs Application",
+            "match": {
+              "location": "StepDefination.TestCaseDesignSteps.user_should_quit_swag_labs_application()"
+            },
+            "keyword": "Then "
+          }
+        ]
+      }
+    ],
+    "name": "Checking Login \u0026 Logout Functionalities of Swag Labs",
+    "description": "",
+    "id": "checking-login-\u0026-logout-functionalities-of-swag-labs",
+    "keyword": "Feature",
+    "uri": "file:Features/EndToEndTesting.feature",
+    "tags": []
+  }
+]
